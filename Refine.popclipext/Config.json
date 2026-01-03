@@ -1,0 +1,13 @@
+{
+  "identifier": "com.runjuu.refine.popclip",
+  "name": "Refine",
+  "description": "Check grammar for selected text with Refine.",
+  "icon": "icon.png",
+  "actions": [
+    {
+      "title": "Refine",
+      "url": "refine://editor?text={popclip text}",
+      "cleanQuery": true
+    }
+  ]
+}
