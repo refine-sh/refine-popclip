@@ -1,8 +1,14 @@
+<p align="center">
+    <a href="https://refine.sh" target="_blank">
+        <img height="160" src="https://refine.sh/icon.png" alt="Refine Logo">
+    </a>
+</p>
+
 # Refine PopClip Extension
 
 [Refine](https://refine.sh) is an offline, privacy-first AI grammar checker for macOS that runs entirely on your Mac.
 
-![Refine PopClip demo](demo.gif)
+[![Refine PopClip demo](demo.gif)](https://refine.sh)
 
 ## Requirements
 - Refine 1.23 or later installed
