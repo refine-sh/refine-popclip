@@ -5,7 +5,7 @@
 ![Refine PopClip demo](demo.gif)
 
 ## Requirements
-- Refine app installed
+- Refine 1.23 or later installed
 - PopClip installed
 
 ## Install

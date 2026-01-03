@@ -3,7 +3,7 @@
 [Refine](https://refine.sh) is an offline, privacy-first AI grammar checker for macOS that runs entirely on your Mac.
 
 ## Requirements
-- Refine app installed
+- Refine 1.23 or later installed
 - PopClip installed
 
 ## Install
