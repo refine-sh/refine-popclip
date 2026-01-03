@@ -7,7 +7,7 @@
 - PopClip installed
 
 ## Install
-- Download the latest `Refine.popclipextz`: https://github.com/runjuu/refine-popclip/releases/latest/download/Refine.popclipextz
+- Download the latest [Refine.popclipextz](https://github.com/runjuu/refine-popclip/releases/latest/download/Refine.popclipextz)
 - Double-click `Refine.popclipext` to install it in PopClip.
 
 ## Use
