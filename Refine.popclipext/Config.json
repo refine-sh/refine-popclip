@@ -1,8 +1,18 @@
 {
   "identifier": "com.runjuu.refine.popclip",
   "name": "Refine",
-  "description": "Check grammar for selected text with Refine.",
+  "description": "Send selected text to Refine's floating editor to check grammar, rewrite, translate, and explain.",
+  "keywords": "grammar rewrite translate explain writing spelling editor",
+  "popclipVersion": 4225,
   "icon": "icon.png",
+  "app": {
+    "name": "Refine",
+    "link": "https://refine.sh",
+    "checkInstalled": true,
+    "bundleIdentifiers": [
+      "com.runjuu.refine"
+    ]
+  },
   "actions": [
     {
       "title": "Refine",
